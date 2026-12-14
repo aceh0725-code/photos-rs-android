@@ -1,4 +1,4 @@
-# photos 갤러리 (Android)
+# nPhoto (Android)
 
 [photos-rs](https://github.com/aceh0725-code/photos-rs-docker) 자가 호스팅 사진 서버를 위한 안드로이드 갤러리 앱입니다. 서버에 있는 사진과 폰에 있는 사진을 함께 봅니다.
 
